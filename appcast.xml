@@ -3,6 +3,21 @@
     <channel>
         <title>Code Launcher</title>
         <item>
+            <title>1.0.4</title>
+            <pubDate>Tue, 22 Dec 2026 16:33:25 -0600</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.6</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Click a project in the list to launch it. The per-row **Launch** button is
+  gone. To delete a project, right-click it and choose **Delete** (the Delete
+  key no longer deletes, since rows can't be selected).
+- New setting: **Quit after launching a project** (Settings > General, off by
+  default). Code Launcher quits once VS Code has opened the project; if the
+  launch fails, it stays open to show the error.
+]]></description>
+            <enclosure url="https://github.com/reidef/code-launcher-releases/releases/download/v1.0.4/CodeLauncher-1.0.4.zip" length="3029482" type="application/octet-stream" sparkle:edSignature="1YsoFycf745Ov7pQxT4L6MyZR3pkOYJwluYaHsROLDFU9H0Xo6emcXqBVwMSZKqIp3dNPeG9+IdjC633JTOIAw=="/>
+        </item>
+        <item>
             <title>1.0.3</title>
             <pubDate>Mon, 21 Dec 2026 08:42:51 -0600</pubDate>
             <sparkle:version>5</sparkle:version>
